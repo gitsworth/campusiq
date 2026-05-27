@@ -1,0 +1,49 @@
+name: campus_iq
+description: CampusIQ - Smart classroom management app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase - database, auth, storage
+  supabase_flutter: ^2.5.3
+
+  # Google Gemini AI - chatbot
+  google_generative_ai: ^0.4.7
+
+  # Google Sign-In
+  google_sign_in: ^6.2.1
+
+  # Calendar widget
+  table_calendar: ^3.1.2
+
+  # File picking for notes upload
+  file_picker: ^8.1.2
+
+  # Opening/viewing files
+  open_filex: ^4.3.4
+
+  # Downloading files
+  path_provider: ^2.1.3
+
+  # Date formatting
+  intl: ^0.19.0
+
+  # HTTP requests (for file download)
+  http: ^1.2.1
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
